@@ -1,0 +1,25 @@
+main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+p {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--space-3);
+}

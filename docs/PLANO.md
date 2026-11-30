@@ -12,7 +12,7 @@ Atualizado em 30/11/2026, depois da criação do projeto em Angular 22.
 | Node | 22.23.3 |
 | Testes | Vitest 5.1.2 com jsdom |
 | Formatação | Prettier já configurado |
-| Estilo | CSS (`styles.css`) |
+| Estilo | CSS com tokens em `src/styles/`; vitrine em `/ui` no desenvolvimento |
 | Lint | ESLint com `angular-eslint` 22 |
 | `npm audit` | 0 vulnerabilidades |
 | Git | `main` no GitHub, repositório público |

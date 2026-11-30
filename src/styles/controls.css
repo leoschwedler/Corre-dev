@@ -1,0 +1,89 @@
+/* Botoes: usar em <button> e <a> */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--size-control);
+  min-width: var(--size-control);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--color-surface-active);
+  color: var(--color-text);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary,
+.btn-primary:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  font-weight: 700;
+}
+
+.btn-primary:hover {
+  border-color: var(--color-accent-hover);
+  background: var(--color-accent-hover);
+}
+
+.btn-outline,
+.btn-outline:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.btn-danger,
+.btn-danger:hover {
+  border-color: var(--color-danger-border);
+  color: var(--color-danger);
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--color-text-muted);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Campos: a classe .input e aplicada por appFieldControl */
+.input {
+  width: 100%;
+  min-height: var(--size-input);
+  padding: 0 0.875rem;
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-input);
+  color: var(--color-text);
+  /* 16px evita o zoom automatico no iOS */
+  font-size: var(--text-input);
+}
+
+textarea.input {
+  min-height: 7.5rem;
+  padding-block: var(--space-3);
+  resize: vertical;
+}
+
+.input::placeholder {
+  color: var(--color-text-dim);
+}
+
+.input[aria-invalid='true'] {
+  border-color: var(--color-danger);
+}

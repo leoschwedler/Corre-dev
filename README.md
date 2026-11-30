@@ -44,6 +44,11 @@ To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use th
 ng test
 ```
 
+## Componentes base
+
+Com `ng serve`, a vitrine fica em `/ui` (so em desenvolvimento). Os componentes estao em
+`src/app/shared/ui/` e os tokens em `src/styles/tokens.css`.
+
 ## Lint and format
 
 ```bash

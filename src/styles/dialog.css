@@ -1,0 +1,12 @@
+.app-dialog-backdrop {
+  background: rgb(5 5 6 / 80%);
+}
+
+.app-dialog-panel {
+  width: min(30rem, calc(100vw - 2rem));
+}
+
+.app-dialog-panel .cdk-dialog-container {
+  display: block;
+  outline: 0;
+}
