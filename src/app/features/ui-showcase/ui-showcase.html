@@ -1,0 +1,34 @@
+<main>
+  <h1>Componentes base</h1>
+
+  <section aria-label="Botões">
+    <button type="button" class="btn btn-primary">❯ primário</button>
+    <button type="button" class="btn btn-outline">+ contorno</button>
+    <button type="button" class="btn">neutro</button>
+    <button type="button" class="btn btn-danger">excluir</button>
+    <button type="button" class="btn btn-ghost">discreto</button>
+    <button type="button" class="btn" disabled>desativado</button>
+  </section>
+
+  <app-field label="email" [error]="emailError()" hint="Usado só nesta vitrine.">
+    <input appFieldControl type="email" placeholder="voce@exemplo.com" [formField]="form.email" />
+  </app-field>
+
+  <app-segmented legend="prioridade" [options]="priorities" [formField]="form.priority" />
+
+  <app-checkbox [formField]="form.done">marcar como feito</app-checkbox>
+
+  <p role="status">
+    prioridade: {{ model().priority }} · feito: {{ model().done ? 'sim' : 'não' }}
+  </p>
+
+  <app-progress-bar label="Progresso de exemplo" [value]="model().done ? 100 : 40" />
+
+  <div class="cards">
+    <app-stat-card label="entradas" value="R$ 0,00" caption="exemplo" />
+    <app-stat-card label="sobra" value="R$ 0,00" tone="success" />
+    <app-stat-card label="extras" value="R$ 0,00" tone="warning" />
+  </div>
+
+  <button type="button" class="btn btn-outline" (click)="openDialog()">abrir janela</button>
+</main>

@@ -1,0 +1,60 @@
+:root {
+  color-scheme: dark;
+
+  /* Superficies */
+  --color-bg: #050506;
+  --color-bg-input: #08080a;
+  --color-surface: #0c0c0e;
+  --color-surface-raised: #0f0f12;
+  --color-surface-bar: #101013;
+  --color-surface-active: #1b1b20;
+
+  /* Texto: todos com pelo menos 4.5:1 sobre as superficies */
+  --color-text: #e4e4e7;
+  --color-text-secondary: #b4b4bd;
+  --color-text-muted: #9d9da7;
+  --color-text-subtle: #8e8e98;
+  --color-text-dim: #888892;
+
+  /* Bordas: as decorativas sao discretas; a de controle tem pelo menos 3:1 */
+  --color-border: #232327;
+  --color-border-dashed: #2a2a30;
+  --color-border-control: #70707a;
+
+  /* Estados */
+  --color-accent: #7ee2a8;
+  --color-accent-hover: #a6f0c4;
+  --color-accent-contrast: #06140c;
+  --color-accent-soft: #13261b;
+  --color-accent-border: #24503a;
+  --color-warning: #f2c66d;
+  --color-danger: #ff9b9b;
+  --color-danger-border: #8a4444;
+  --color-info: #7cc4f2;
+  --color-llm: #c9b8ff;
+
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+  --font-sans: 'Geist', system-ui, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.9375rem;
+  --text-input: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.75rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Altura minima de qualquer alvo de toque */
+  --size-control: 2.75rem;
+  --size-input: 3rem;
+}
